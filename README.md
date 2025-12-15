@@ -48,6 +48,16 @@ CDP SDK has auto-generated SDK docs for each of the full-featured client librari
 - [Python](https://coinbase.github.io/cdp-sdk/python)
 - [Go](https://coinbase.github.io/cdp-sdk/go)
 
+### OpenAPI preprocessing
+
+In some environments, the `X-Wallet-Auth` header must be optional for tooling
+(code generators, validators, or gateways).
+
+You can preprocess the OpenAPI specification using the provided script:
+
+```bash
+python scripts/preprocess_openapi.py openapi.yaml openapi.processed.yaml
+
 Further documentation is also available on the CDP docs website:
 
 - [Wallet API v2](https://docs.cdp.coinbase.com/wallet-api-v2/docs/welcome)
